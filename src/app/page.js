@@ -206,6 +206,7 @@ const getColor = (element) => {
           className="w-full h-auto"
         />
 
+      {/* 세번째 장면 */}
         <div className="absolute top-[-35%] left-[-35%] w-[150%] h-auto">
           <svg
             viewBox="0 0 448 139"

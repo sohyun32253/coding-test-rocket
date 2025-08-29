@@ -27,10 +27,10 @@ const datas = [
       label: "天干",
       text: "(천간)",
       items: [
-        { char: "壬", meaning: "임수", element: "陽水" },
-        { char: "丁", meaning: "정화", element: "陰火"  },
-        { char: "癸", meaning: "계수", element: "陰水"  },
-        { char: "癸", meaning: "계수", element: "陰水"  },
+        { char: "壬", meaning: "임", element: "陽水" },
+        { char: "丁", meaning: "정", element: "陰火"  },
+        { char: "癸", meaning: "계", element: "陰水"  },
+        { char: "癸", meaning: "계", element: "陰水"  },
       ],
       },
      {
@@ -38,10 +38,10 @@ const datas = [
     label: "地支",
     text: "(지지)",
     items: [
-      { char: "寅", meaning: "인목", element: "陽木"  },
-      { char: "巳", meaning: "사화", element: "陰火"  },
-      { char: "亥", meaning: "해수", element: "陰水"  },
-      { char: "酉", meaning: "유금", element: "陰金"  },
+      { char: "寅", meaning: "인", element: "陽木"  },
+      { char: "巳", meaning: "사", element: "陰火"  },
+      { char: "亥", meaning: "해", element: "陰水"  },
+      { char: "酉", meaning: "유", element: "陰金"  },
     ],
   },
   {
